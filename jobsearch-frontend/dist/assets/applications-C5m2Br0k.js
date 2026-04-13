@@ -1,0 +1,1 @@
+import{A as e}from"./index-CFSxn63n.js";const s=t=>e.post("/job-seeker/applications",t),o=t=>e.get("/job-seeker/applications",{params:t}),i=t=>e.put(`/job-seeker/applications/${t}/withdraw`),r=t=>e.get("/employer/applications",{params:t}),n=(t,p)=>e.put(`/employer/applications/${t}/status`,p);export{s as a,r as b,o as g,n as u,i as w};
