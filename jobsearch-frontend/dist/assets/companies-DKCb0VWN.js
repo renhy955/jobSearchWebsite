@@ -1,0 +1,1 @@
+import{A as o}from"./index-CFSxn63n.js";const r=e=>o.get("/jobs/companies",{params:e}),s=e=>o.get(`/jobs/companies/${e}`),p=()=>o.get("/employer/profile"),a=e=>o.put("/employer/profile",e);export{s as a,p as b,r as g,a as u};
